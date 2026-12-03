@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Professional résumé of Ogbole Ene, a Nigerian Army Signal Corps professional with experience in radio communications and training in database management.">
+  <meta name="theme-color" content="#10263f">
+  <title>Ogbole Ene | Professional Résumé</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172b3d;
+      --navy: #10263f;
+      --blue: #244762;
+      --accent: #c49a58;
+      --paper: #fff;
+      --canvas: #f3f6f8;
+      --muted: #607181;
+      --line: #e1e8ed;
+      --soft: #edf2f5;
+      --shadow: 0 16px 42px rgb(16 38 63 / 8%);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--canvas);
+      color: var(--ink);
+      font: 16px/1.7 "Segoe UI", Arial, sans-serif;
+    }
+
+    a { color: inherit; }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .site-header {
+      position: sticky;
+      z-index: 10;
+      top: 0;
+      background: var(--navy);
+      color: var(--paper);
+    }
+
+    .navigation {
+      display: flex;
+      width: min(1120px, 100%);
+      min-height: 68px;
+      align-items: center;
+      justify-content: space-between;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .brand {
+      color: var(--paper);
+      font-size: 15px;
+      font-weight: 750;
+      letter-spacing: .14em;
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #e7edf2;
+      font-size: 14px;
+      text-decoration: none;
+    }
+
+    .nav-links a:hover { color: #f0c77f; }
+
+    .menu-button {
+      display: none;
+      border: 1px solid #8da0b0;
+      border-radius: 6px;
+      background: transparent;
+      color: var(--paper);
+      cursor: pointer;
+      font: inherit;
+      padding: 7px 11px;
+    }
+
+    .page {
+      width: min(1120px, 100%);
+      margin: 34px auto;
+      padding: 0 24px;
+    }
+
+    .hero {
+      display: flex;
+      min-height: 300px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 36px;
+      overflow: hidden;
+      border: 1px solid rgb(255 255 255 / 12%);
+      border-radius: 18px;
+      background:
+        radial-gradient(ellipse at 92% 10%, rgb(196 154 88 / 18%), transparent 34%),
+        linear-gradient(125deg, var(--navy), var(--blue));
+      box-shadow: var(--shadow);
+      color: var(--paper);
+      padding: 42px 48px;
+    }
+
+    .eyebrow {
+      color: #f0c77f;
+      font-size: 12px;
+      font-weight: 750;
+      letter-spacing: .19em;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      margin: 8px 0 2px;
+      font-size: clamp(38px, 6vw, 58px);
+      letter-spacing: -.035em;
+      line-height: 1.15;
+    }
+
+    .hero h2 {
+      margin: 8px 0 13px;
+      color: #d7e1e9;
+      font-size: clamp(17px, 2.5vw, 21px);
+      font-weight: 500;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: 0;
+      color: #e4ebf0;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .button {
+      display: inline-flex;
+      min-height: 44px;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid transparent;
+      border-radius: 7px;
+      cursor: pointer;
+      font: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 9px 16px;
+      text-decoration: none;
+    }
+
+    .button-primary {
+      background: var(--accent);
+      color: var(--navy);
+    }
+
+    .button-primary:hover { background: #d5ad6e; }
+
+    .button-secondary {
+      border-color: #b7c5d0;
+      color: var(--paper);
+    }
+
+    .button-secondary:hover { background: rgb(255 255 255 / 9%); }
+
+    .monogram {
+      display: grid;
+      width: 116px;
+      height: 116px;
+      flex: 0 0 116px;
+      place-items: center;
+      border: 1px solid rgb(240 199 127 / 78%);
+      border-radius: 50%;
+      background: rgb(255 255 255 / 5%);
+      color: #f0c77f;
+      font-size: 34px;
+      font-weight: 700;
+      letter-spacing: .04em;
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.7fr) minmax(250px, .85fr);
+      align-items: start;
+      gap: 24px;
+      margin-top: 24px;
+    }
+
+    .card {
+      margin-bottom: 20px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--paper);
+      box-shadow: 0 5px 18px rgb(16 38 63 / 3%);
+      padding: 25px 27px;
+    }
+
+    .card h2 {
+      margin: 0 0 19px;
+      color: var(--navy);
+      font-size: 16px;
+      letter-spacing: .085em;
+      text-transform: uppercase;
+    }
+
+    .card h2::after {
+      display: block;
+      width: 38px;
+      height: 3px;
+      margin-top: 8px;
+      background: var(--accent);
+      content: "";
+    }
+
+    .card p { margin: 0 0 12px; }
+    .card p:last-child { margin-bottom: 0; }
+
+    .timeline {
+      border-left: 2px solid var(--line);
+      margin-left: 5px;
+      padding-left: 20px;
+    }
+
+    .timeline-item {
+      position: relative;
+      margin: 0 0 23px;
+    }
+
+    .timeline-item:last-child { margin-bottom: 0; }
+
+    .timeline-item::before {
+      position: absolute;
+      top: 8px;
+      left: -27px;
+      width: 10px;
+      height: 10px;
+      border: 2px solid var(--paper);
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 0 1px var(--accent);
+      content: "";
+    }
+
+    .timeline-item h3 {
+      margin: 0;
+      color: var(--navy);
+      font-size: 16px;
+      line-height: 1.45;
+    }
+
+    .meta {
+      margin: 4px 0 9px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .experience-list {
+      margin: 11px 0 0;
+      padding-left: 19px;
+    }
+
+    .experience-list li { margin: 5px 0; }
+
+    .contact-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .contact-list li {
+      border-bottom: 1px solid var(--line);
+      padding: 11px 0;
+    }
+
+    .contact-list li:first-child { padding-top: 0; }
+    .contact-list li:last-child { border-bottom: 0; padding-bottom: 0; }
+
+    .label {
+      display: block;
+      margin-bottom: 2px;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 750;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+
+    .contact-list a {
+      color: var(--navy);
+      overflow-wrap: anywhere;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .skill {
+      border: 1px solid #e2e9ee;
+      border-radius: 999px;
+      background: var(--soft);
+      color: var(--navy);
+      font-size: 12px;
+      font-weight: 650;
+      padding: 6px 10px;
+    }
+
+    .site-footer {
+      padding: 8px 0 24px;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+
+    @media (max-width: 760px) {
+      .navigation { min-height: 62px; }
+      .menu-button { display: inline-flex; }
+
+      .nav-links {
+        position: absolute;
+        top: 62px;
+        right: 0;
+        left: 0;
+        display: none;
+        align-items: stretch;
+        gap: 0;
+        border-top: 1px solid rgb(255 255 255 / 12%);
+        background: var(--navy);
+        padding: 8px 24px 16px;
+      }
+
+      .nav-links.is-open { display: flex; flex-direction: column; }
+      .nav-links a { display: block; padding: 9px 0; }
+      .page { margin-top: 20px; padding: 0 16px; }
+      .hero { min-height: auto; padding: 30px 24px; }
+      .monogram { width: 76px; height: 76px; flex-basis: 76px; font-size: 25px; }
+      .layout { grid-template-columns: 1fr; gap: 0; margin-top: 18px; }
+      .card { padding: 22px; }
+    }
+
+    @media (max-width: 480px) {
+      .hero { flex-direction: column-reverse; align-items: flex-start; gap: 20px; }
+      .hero h1 { font-size: 40px; }
+      .hero-actions { width: 100%; }
+      .button { flex: 1 1 auto; }
+    }
+
+    @media print {
+      @page { margin: 14mm; }
+      body { background: var(--paper); font-size: 10pt; }
+      .site-header, .hero-actions, .site-footer { display: none !important; }
+      .page { width: 100%; margin: 0; padding: 0; }
+      .hero {
+        min-height: auto;
+        border-radius: 0;
+        box-shadow: none;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+        padding: 24px;
+      }
+      .monogram { width: 76px; height: 76px; flex-basis: 76px; font-size: 25px; }
+      .layout { grid-template-columns: 1.6fr .9fr; gap: 14px; margin-top: 14px; }
+      .card { break-inside: avoid; box-shadow: none; margin-bottom: 12px; padding: 16px; }
+      a { text-decoration: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navigation" aria-label="Main navigation">
+      <a class="brand" href="#top">OGBOLE ENE</a>
+      <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#profile">Profile</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#training">Training</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page" id="top">
+    <section class="hero" aria-labelledby="name">
+      <div>
+        <span class="eyebrow">Professional résumé</span>
+        <h1 id="name">Ogbole Ene</h1>
+        <h2>Signal Corps Professional | Radio Communications &amp; Database Management</h2>
+        <p>Disciplined Nigerian Army Signal Corps professional with experience supporting radio communications and unit operations. Brings a strong foundation in teamwork, communication, responsibility and database management training.</p>
+        <div class="hero-actions">
+          <button class="button button-primary" type="button" onclick="window.print()">Download / Save as PDF</button>
+          <a class="button button-secondary" href="mailto:ogbolee98@gmail.com">Email Ogbole</a>
+        </div>
+      </div>
+      <div class="monogram" aria-hidden="true">OE</div>
+    </section>
+
+    <div class="layout">
+      <div>
+        <section class="card" id="profile">
+          <h2>Professional Profile</h2>
+          <p>Serving as a Lance Corporal in the Nigerian Army Signal Corps, with practical experience in radio operation, message handling and communications support. Trained in signal procedures and database management.</p>
+          <p>Recognised for discipline, teamwork and a responsible approach to work in structured, high-pressure environments. Interested in applying these transferable skills in a professional role with opportunities to contribute and continue developing.</p>
+        </section>
+
+        <section class="card" id="experience">
+          <h2>Professional Experience</h2>
+          <div class="timeline">
+            <article class="timeline-item">
+              <h3>Nigerian Army — Signal Corps</h3>
+              <div class="meta">Lance Corporal | Nigeria</div>
+              <p>Supports unit communications and administrative activities as part of a disciplined, team-based service environment.</p>
+              <ul class="experience-list">
+                <li>Operates radio communication equipment and follows established communication procedures.</li>
+                <li>Supports the timely handling and transmission of messages.</li>
+                <li>Contributes to equipment readiness and accurate administrative records.</li>
+                <li>Works collaboratively while maintaining professionalism and discretion.</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="card" id="training">
+          <h2>Courses &amp; Professional Training</h2>
+          <div class="timeline">
+            <article class="timeline-item">
+              <h3>SSBC Course</h3>
+              <div class="meta">Nigerian Army School of Signals (NASS) | Lagos, Nigeria</div>
+              <p>Military signal and communications training.</p>
+            </article>
+            <article class="timeline-item">
+              <h3>Radio Operator Course</h3>
+              <div class="meta">Nigerian Army School of Signals (NASS) | Lagos, Nigeria</div>
+              <p>Radio operation, communication procedures and equipment handling.</p>
+            </article>
+            <article class="timeline-item">
+              <h3>Database Management</h3>
+              <div class="meta">Cyber Warfare School, Nigerian Army School of Signals | Nigeria</div>
+              <p>Training in database management, cyber awareness and information systems.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="card" id="education">
+          <h2>Education</h2>
+          <div class="timeline">
+            <article class="timeline-item">
+              <h3>Methodist High School, Odoba</h3>
+              <div class="meta">Secondary Education | Nigeria</div>
+            </article>
+          </div>
+        </section>
+      </div>
+
+      <aside>
+        <section class="card" id="contact">
+          <h2>Contact</h2>
+          <ul class="contact-list">
+            <li><span class="label">Email</span><a href="mailto:ogbolee98@gmail.com">ogbolee98@gmail.com</a></li>
+            <li><span class="label">Location</span>Nigeria</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>Core Skills</h2>
+          <div class="skills" aria-label="Professional skills">
+            <span class="skill">Radio Operation</span>
+            <span class="skill">Military Communications</span>
+            <span class="skill">Database Management</span>
+            <span class="skill">Cyber Awareness</span>
+            <span class="skill">Teamwork</span>
+            <span class="skill">Leadership</span>
+            <span class="skill">Communication</span>
+            <span class="skill">Problem-solving</span>
+            <span class="skill">Discipline</span>
+          </div>
+        </section>
+      </aside>
+    </div>
+    <footer class="site-footer">© <span id="year"></span> Ogbole Ene</footer>
+  </main>
+
+  <script>
+    const menuButton = document.getElementById("menuButton");
+    const navLinks = document.getElementById("navLinks");
+
+    menuButton.addEventListener("click", () => {
+      const isExpanded = menuButton.getAttribute("aria-expanded") === "true";
+      menuButton.setAttribute("aria-expanded", String(!isExpanded));
+      navLinks.classList.toggle("is-open", !isExpanded);
+    });
+
+    navLinks.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        menuButton.setAttribute("aria-expanded", "false");
+        navLinks.classList.remove("is-open");
+      });
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
